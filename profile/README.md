@@ -4,7 +4,7 @@
 **Tokens on BNB Chain pay their holders in shielded ZEC.**<br>
 Nobody can tell which holder a claim belongs to.
 
-[Website](https://zelorahq.pages.dev) &nbsp;&nbsp; [Documentation](https://zelorahq.pages.dev/#/docs) &nbsp;&nbsp; [X @ZeloraHQ](https://x.com/ZeloraHQ) &nbsp;&nbsp; [Telegram news](https://t.me/zelora_network) &nbsp;&nbsp; [Chat](https://t.me/zelora_chat)
+[Website](https://zelora.zerobots.network) &nbsp;&nbsp; [Documentation](https://zelora.zerobots.network/#/docs) &nbsp;&nbsp; [X @ZeloraHQ](https://x.com/ZeloraHQ) &nbsp;&nbsp; [Telegram news](https://t.me/zelora_network) &nbsp;&nbsp; [Chat](https://t.me/zelora_chat)
 </div>
 
 ## One reward, four hands
